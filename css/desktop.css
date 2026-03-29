@@ -1,0 +1,92 @@
+/* ============================================================
+   desktop.css — Breakpoints desktop (≥ 1024px) e wide (≥ 1280px)
+   ============================================================ */
+
+@media (min-width: 1024px) {
+
+  /* ── Áreas: 3 colunas ── */
+  .areas-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* ── Hero ── */
+  .hero-desc {
+    font-size: 1.05rem;
+  }
+
+  /* ── Seções com mais respiro ── */
+  section {
+    padding: 8rem 4rem;
+  }
+
+  /* ── Header mais espaçoso ── */
+  header {
+    padding: 1.5rem 4rem;
+  }
+
+  /* ── Depoimentos: mantém 2 colunas, aumenta padding interno ── */
+  .testi-card {
+    padding: 2.25rem;
+  }
+
+  /* ── Steps lado a lado ── */
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 3rem;
+  }
+  .step:not(:last-child)::after {
+    display: none;
+  }
+  .step {
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(201,168,76,0.08);
+  }
+  .step:nth-child(n+3) {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  /* ── Stat numbers maiores ── */
+  .stat-number {
+    font-size: 2.5rem;
+  }
+
+}
+
+@media (min-width: 1280px) {
+
+  /* ── Largura máxima centralizada ── */
+  header,
+  .hero-content,
+  section > *:not(.hero-lines):not(.hero-bg-text) {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  section {
+    padding: 9rem 5rem;
+  }
+
+  header {
+    padding: 1.5rem 5rem;
+  }
+
+  /* ── Hero desc ainda maior ── */
+  .hero-desc {
+    font-size: 1.1rem;
+    max-width: 42ch;
+  }
+
+  /* ── Áreas: cards com mais padding ── */
+  .area-card {
+    padding: 2.5rem 2rem;
+  }
+
+  /* ── Depoimentos: 4 colunas ── */
+  .testi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}

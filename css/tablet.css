@@ -1,0 +1,73 @@
+/* ============================================================
+   tablet.css — Breakpoint tablet (≥ 768px)
+   ============================================================ */
+
+@media (min-width: 768px) {
+
+  /* ── Header ── */
+  header {
+    padding: 1.25rem 3rem;
+  }
+
+  /* Nav desktop visível */
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+  nav a {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color 0.2s;
+  }
+  nav a:hover {
+    color: var(--gold);
+  }
+
+  /* Hamburger oculto */
+  .hamburger {
+    display: none;
+  }
+
+  /* ── Seções ── */
+  section {
+    padding: 7rem 3rem;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    padding: 9rem 3rem 5rem;
+  }
+
+  /* ── Sobre ── */
+  .about-grid {
+    grid-template-columns: 1fr 1.4fr;
+    align-items: center;
+    gap: 5rem;
+  }
+
+  /* ── Áreas ── */
+  .areas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ── Depoimentos ── */
+  .testi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ── Contato ── */
+  .contact-grid {
+    grid-template-columns: 1fr 1.4fr;
+    align-items: start;
+    gap: 5rem;
+  }
+
+  /* ── Footer ── */
+  footer {
+    padding: 2.5rem 3rem;
+  }
+
+}

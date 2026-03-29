@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Advocacia especializada em direito de família, empresarial e trabalhista. Atendimento personalizado com excelência jurídica em São Paulo." />
+  <meta name="keywords" content="advogado, advocacia, direito de família, direito empresarial, direito trabalhista, São Paulo" />
+  <meta name="author" content="Dr. Rafael Monteiro — Advocacia" />
+  <meta property="og:title" content="Dr. Rafael Monteiro — Advocacia Especializada" />
+  <meta property="og:description" content="Soluções jurídicas com precisão, ética e comprometimento." />
+  <meta property="og:type" content="website" />
+  <title>Dr. Rafael Monteiro — Advocacia Especializada</title>
+
+  <!-- Estilos: mobile-first → tablet → desktop -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/tablet.css" />
+  <link rel="stylesheet" href="css/desktop.css" />
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <header>
+    <div class="logo">
+      Dr. Rafael Monteiro
+      <span>Advocacia Especializada</span>
+    </div>
+
+    <nav aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas</a>
+      <a href="#processo">Processo</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato" class="btn-primary" style="padding:0.55rem 1.2rem;font-size:0.72rem;">Consulta gratuita</a>
+    </nav>
+
+    <button class="hamburger" id="ham" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Menu mobile fullscreen -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu móvel">
+    <a href="#sobre">Sobre</a>
+    <a href="#areas">Áreas</a>
+    <a href="#processo">Processo</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <!-- ════════════════════════════════════════════
+       CONTEÚDO PRINCIPAL
+  ════════════════════════════════════════════ -->
+  <main>
+
+    <!-- ── Hero ── -->
+    <section class="hero" aria-labelledby="hero-title">
+
+      <!-- Linhas decorativas (aria-hidden pois são puramente visuais) -->
+      <svg class="hero-lines" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <line x1="0"   y1="0" x2="400" y2="600"/>
+        <line x1="80"  y1="0" x2="480" y2="600"/>
+        <line x1="160" y1="0" x2="560" y2="600"/>
+        <line x1="240" y1="0" x2="640" y2="600"/>
+        <line x1="0"   y1="0" x2="0"   y2="600"/>
+      </svg>
+
+      <div class="hero-bg-text" aria-hidden="true">§</div>
+
+      <div class="hero-content">
+        <p class="eyebrow reveal">OAB/SP 123.456</p>
+        <h1 id="hero-title" class="reveal">
+          Justiça com<br><em>precisão</em><br>e propósito.
+        </h1>
+        <p class="hero-desc reveal">
+          Assessoria jurídica especializada para pessoas e empresas que precisam de mais do que um advogado — precisam de um parceiro estratégico.
+        </p>
+        <div class="btn-group reveal">
+          <a href="#contato" class="btn-primary">Consulta gratuita →</a>
+          <a href="#areas" class="btn-ghost">Nossas áreas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Sobre ── -->
+    <section class="about" id="sobre" aria-labelledby="sobre-title">
+      <div class="about-grid">
+
+        <div class="about-photo reveal-left">
+          <div class="about-photo-frame">
+            <img src="assets/images/rafael-monteiro.png" alt="Dr. Rafael Monteiro">
+            <div class="avatar-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="100" cy="85" rx="52" ry="58" fill="rgba(201,168,76,1)"/>
+                <path d="M0 280C0 210 40 180 100 175C160 180 200 210 200 280Z" fill="rgba(201,168,76,1)"/>
+              </svg>
+            </div>
+          </div>
+          <span class="badge-oab">OAB/SP 123.456</span>
+        </div>
+
+        <div class="about-text reveal-right">
+          <p class="section-label">Quem somos</p>
+          <div class="divider"></div>
+          <h2 id="sobre-title">15 anos construindo defesas sólidas.</h2>
+          <p class="lead" style="margin-bottom:1rem;">
+            O escritório Monteiro Advocacia nasceu do compromisso com a excelência técnica e a atenção genuína a cada cliente. Acreditamos que uma boa advocacia começa pela escuta.
+          </p>
+          <p class="lead">
+            Com atuação em direito de família, empresarial e trabalhista, oferecemos soluções jurídicas com clareza, ética e resultados demonstráveis.
+          </p>
+          <div class="stats-row">
+            <div class="stat reveal">
+              <div class="stat-number">+800</div>
+              <div class="stat-label">Casos resolvidos</div>
+            </div>
+            <div class="stat reveal">
+              <div class="stat-number">15</div>
+              <div class="stat-label">Anos de atuação</div>
+            </div>
+            <div class="stat reveal">
+              <div class="stat-number">97%</div>
+              <div class="stat-label">Satisfação</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Áreas de atuação ── -->
+    <section class="areas" id="areas" aria-labelledby="areas-title">
+      <p class="section-label reveal">Especialidades</p>
+      <div class="divider reveal"></div>
+      <h2 id="areas-title" class="reveal">Áreas de atuação.</h2>
+      <p class="lead reveal">Expertise concentrada. Resultados consistentes.</p>
+
+      <div class="areas-grid" role="list">
+
+        <article class="area-card reveal" role="listitem">
+          <div class="area-icon" aria-hidden="true">⚖</div>
+          <h3>Direito de Família</h3>
+          <p>Divórcio, guarda, pensão alimentícia, inventário e planejamento sucessório. Conduzimos processos delicados com discrição e humanidade.</p>
+        </article>
+
+        <article class="area-card reveal" role="listitem">
+          <div class="area-icon" aria-hidden="true">🏢</div>
+          <h3>Direito Empresarial</h3>
+          <p>Contratos, constituição de empresas, fusões, recuperação judicial e contencioso empresarial. Protegemos seu negócio em cada etapa.</p>
+        </article>
+
+        <article class="area-card reveal" role="listitem">
+          <div class="area-icon" aria-hidden="true">📋</div>
+          <h3>Direito Trabalhista</h3>
+          <p>Defesa de empregados e empregadores, reclamações trabalhistas, rescisões e acordos. Atuação estratégica em todas as instâncias.</p>
+        </article>
+
+        <article class="area-card reveal" role="listitem">
+          <div class="area-icon" aria-hidden="true">🏠</div>
+          <h3>Direito Imobiliário</h3>
+          <p>Compra e venda, locações, usucapião, regularização de imóveis e contratos de financiamento. Segurança jurídica nas suas transações.</p>
+        </article>
+
+        <article class="area-card reveal" role="listitem">
+          <div class="area-icon" aria-hidden="true">🛡</div>
+          <h3>Direito do Consumidor</h3>
+          <p>Defesa em relações de consumo, revisão de contratos abusivos, indenizações e ações coletivas. Seus direitos, nossa prioridade.</p>
+        </article>
+
+        <article class="area-card reveal" role="listitem">
+          <div class="area-icon" aria-hidden="true">📝</div>
+          <h3>Consultoria Preventiva</h3>
+          <p>Assessoria jurídica contínua para evitar litígios, revisar contratos e tomar decisões com segurança. Custo menor, proteção maior.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ── Processo ── -->
+    <section class="process" id="processo" aria-labelledby="processo-title">
+      <p class="section-label reveal">Como trabalhamos</p>
+      <div class="divider reveal"></div>
+      <h2 id="processo-title" class="reveal">Do primeiro contato<br>à resolução final.</h2>
+
+      <div class="steps" role="list">
+
+        <article class="step reveal" role="listitem">
+          <div class="step-num" aria-hidden="true">01</div>
+          <div class="step-body">
+            <h3>Consulta inicial gratuita</h3>
+            <p>Uma conversa sem compromisso para entender sua situação, avaliar os riscos e apresentar os caminhos possíveis com honestidade.</p>
+          </div>
+        </article>
+
+        <article class="step reveal" role="listitem">
+          <div class="step-num" aria-hidden="true">02</div>
+          <div class="step-body">
+            <h3>Análise e estratégia</h3>
+            <p>Estudamos o caso a fundo, mapeamos precedentes e construímos uma estratégia jurídica personalizada com foco no seu objetivo.</p>
+          </div>
+        </article>
+
+        <article class="step reveal" role="listitem">
+          <div class="step-num" aria-hidden="true">03</div>
+          <div class="step-body">
+            <h3>Atuação e acompanhamento</h3>
+            <p>Representamos seus interesses com rigor técnico, mantendo você informado em cada etapa do processo de forma clara e objetiva.</p>
+          </div>
+        </article>
+
+        <article class="step reveal" role="listitem">
+          <div class="step-num" aria-hidden="true">04</div>
+          <div class="step-body">
+            <h3>Resolução e relatório final</h3>
+            <p>Comunicamos o resultado, explicamos os próximos passos e garantimos que você compreenda plenamente o desfecho do seu caso.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ── Depoimentos ── -->
+    <section class="testimonials" id="depoimentos" aria-labelledby="depoimentos-title">
+      <p class="section-label reveal">O que dizem</p>
+      <div class="divider reveal"></div>
+      <h2 id="depoimentos-title" class="reveal">Clientes que confiam.</h2>
+
+      <div class="testi-grid">
+
+        <article class="testi-card reveal">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote class="testi-text">
+            "Em um processo de divórcio extremamente difícil, o Dr. Rafael conduziu tudo com seriedade e sensibilidade. Senti-me amparada em cada momento."
+          </blockquote>
+          <footer class="testi-author">
+            <div class="testi-avatar" aria-hidden="true">AM</div>
+            <div>
+              <div class="testi-name">Ana Maria S.</div>
+              <div class="testi-role">Direito de Família</div>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testi-card reveal">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote class="testi-text">
+            "Precisávamos de um advogado que entendesse nosso negócio. O escritório superou as expectativas — claros, estratégicos e sempre disponíveis."
+          </blockquote>
+          <footer class="testi-author">
+            <div class="testi-avatar" aria-hidden="true">RC</div>
+            <div>
+              <div class="testi-name">Ricardo C.</div>
+              <div class="testi-role">Direito Empresarial — CEO</div>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testi-card reveal">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote class="testi-text">
+            "Fui demitido de forma irregular e não sabia o que fazer. Graças ao apoio do escritório recuperei meus direitos e minha tranquilidade."
+          </blockquote>
+          <footer class="testi-author">
+            <div class="testi-avatar" aria-hidden="true">JP</div>
+            <div>
+              <div class="testi-name">João P.</div>
+              <div class="testi-role">Direito Trabalhista</div>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testi-card reveal">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote class="testi-text">
+            "A consultoria preventiva nos poupou de um processo custoso. O investimento em assessoria jurídica contínua foi a melhor decisão que tomamos."
+          </blockquote>
+          <footer class="testi-author">
+            <div class="testi-avatar" aria-hidden="true">CL</div>
+            <div>
+              <div class="testi-name">Carla L.</div>
+              <div class="testi-role">Consultoria — Empresária</div>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ── Contato ── -->
+    <section class="contact" id="contato" aria-labelledby="contato-title">
+      <div class="contact-grid">
+
+        <div>
+          <p class="section-label reveal">Fale conosco</p>
+          <div class="divider reveal"></div>
+          <h2 id="contato-title" class="reveal">Sua consulta<br>gratuita começa aqui.</h2>
+          <p class="lead reveal" style="margin-bottom:2.5rem;">
+            Sem julgamentos, sem compromisso. Apenas uma conversa honesta sobre como podemos ajudar.
+          </p>
+
+          <address class="contact-info" style="font-style:normal;">
+            <div class="contact-item reveal">
+              <div class="contact-icon" aria-hidden="true">📍</div>
+              <div>
+                <div class="contact-item-label">Endereço</div>
+                <div class="contact-item-value">Av. Paulista, 1000 — Cj. 501<br>São Paulo – SP</div>
+              </div>
+            </div>
+            <div class="contact-item reveal">
+              <div class="contact-icon" aria-hidden="true">📞</div>
+              <div>
+                <div class="contact-item-label">Telefone</div>
+                <div class="contact-item-value">
+                  <a href="tel:+551198765432">(11) 98765-4321</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item reveal">
+              <div class="contact-icon" aria-hidden="true">✉</div>
+              <div>
+                <div class="contact-item-label">E-mail</div>
+                <div class="contact-item-value">
+                  <a href="mailto:contato@rafaelmonteiro.adv.br">contato@rafaelmonteiro.adv.br</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item reveal">
+              <div class="contact-icon" aria-hidden="true">🕐</div>
+              <div>
+                <div class="contact-item-label">Horário</div>
+                <div class="contact-item-value">Seg–Sex, 9h às 18h</div>
+              </div>
+            </div>
+          </address>
+        </div>
+
+        <div class="reveal">
+          <form action="#" method="post" novalidate aria-label="Formulário de contato">
+            <div class="form-group">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="area">Área de interesse</label>
+              <select id="area" name="area" required>
+                <option value="" disabled selected>Selecione uma área</option>
+                <option value="familia">Direito de Família</option>
+                <option value="empresarial">Direito Empresarial</option>
+                <option value="trabalhista">Direito Trabalhista</option>
+                <option value="imobiliario">Direito Imobiliário</option>
+                <option value="consumidor">Direito do Consumidor</option>
+                <option value="consultoria">Consultoria Preventiva</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Descreva brevemente sua situação</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Conte-nos o que está acontecendo..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Enviar mensagem →</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-logo">Dr. Rafael Monteiro — Advocacia</div>
+    <nav class="footer-links" aria-label="Links do rodapé">
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas</a>
+      <a href="#processo">Processo</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <p class="footer-copy">© 2025 Monteiro Advocacia. OAB/SP 123.456. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- ── WhatsApp flutuante ── -->
+  <a href="https://wa.me/5511987654321" class="whatsapp-btn" aria-label="Fale conosco no WhatsApp" rel="noopener noreferrer" target="_blank">
+    <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.528 5.837L.057 23.882l6.224-1.446A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.787 9.787 0 01-5.002-1.374l-.359-.214-3.714.862.878-3.615-.234-.371A9.775 9.775 0 012.182 12C2.182 6.575 6.575 2.182 12 2.182S21.818 6.575 21.818 12 17.425 21.818 12 21.818z"/>
+    </svg>
+  </a>
+
+  <!-- JavaScript: carregado no final para não bloquear renderização -->
+  <script src="script/main.js"></script>
+
+</body>
+</html>
